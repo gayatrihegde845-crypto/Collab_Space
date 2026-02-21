@@ -1,0 +1,5 @@
+{
+  "name": "SecureAuth User Management",
+  "description": "A robust User Management Module with JWT authentication, role-based access control, and a modern dashboard.",
+  "requestFramePermissions": []
+}
